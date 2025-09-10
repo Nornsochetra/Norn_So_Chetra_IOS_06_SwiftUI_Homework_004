@@ -45,7 +45,7 @@ struct ContentView: View {
                 .ignoresSafeArea()
             VStack{
                 CustomProfileView(image: "itachi", name: "Hell, So Chetra!", subtitle: "View Profile", image2: "notificatioIcon", image3: "IconGoToQR",showQR: $isShow)
-                ScrollView(showsIndicators: false){
+                ScrollView(showsIndicators: false){   
                     CustomMoneyView()
                     
                     // drag drop section
